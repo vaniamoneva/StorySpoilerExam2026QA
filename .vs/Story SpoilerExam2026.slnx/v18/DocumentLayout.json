@@ -1,0 +1,94 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A199719-38BE-4A7F-B8FB-E0859118694F}|Story SpoilerExam2026\\Story SpoilerExam2026.csproj|d:\\vania-moneva\\softuni\\05. back-end technologies\\06. back-end technologies advanced\\exam\\story spoilerexam2026\\story spoilerexam2026\\dto\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A199719-38BE-4A7F-B8FB-E0859118694F}|Story SpoilerExam2026\\Story SpoilerExam2026.csproj|solutionrelative:story spoilerexam2026\\dto\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A199719-38BE-4A7F-B8FB-E0859118694F}|Story SpoilerExam2026\\Story SpoilerExam2026.csproj|d:\\vania-moneva\\softuni\\05. back-end technologies\\06. back-end technologies advanced\\exam\\story spoilerexam2026\\story spoilerexam2026\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A199719-38BE-4A7F-B8FB-E0859118694F}|Story SpoilerExam2026\\Story SpoilerExam2026.csproj|solutionrelative:story spoilerexam2026\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A199719-38BE-4A7F-B8FB-E0859118694F}|Story SpoilerExam2026\\Story SpoilerExam2026.csproj|d:\\vania-moneva\\softuni\\05. back-end technologies\\06. back-end technologies advanced\\exam\\story spoilerexam2026\\story spoilerexam2026\\dto\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A199719-38BE-4A7F-B8FB-E0859118694F}|Story SpoilerExam2026\\Story SpoilerExam2026.csproj|solutionrelative:story spoilerexam2026\\dto\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StoryDTO.cs",
+              "DocumentMoniker": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\Story SpoilerExam2026\\DTO\\StoryDTO.cs",
+              "RelativeDocumentMoniker": "Story SpoilerExam2026\\DTO\\StoryDTO.cs",
+              "ToolTip": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\Story SpoilerExam2026\\DTO\\StoryDTO.cs",
+              "RelativeToolTip": "Story SpoilerExam2026\\DTO\\StoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:37:01.103Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ApiResponseDTO.cs",
+              "DocumentMoniker": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\Story SpoilerExam2026\\DTO\\ApiResponseDTO.cs",
+              "RelativeDocumentMoniker": "Story SpoilerExam2026\\DTO\\ApiResponseDTO.cs",
+              "ToolTip": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\Story SpoilerExam2026\\DTO\\ApiResponseDTO.cs",
+              "RelativeToolTip": "Story SpoilerExam2026\\DTO\\ApiResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:36:43.958Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\Story SpoilerExam2026\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Story SpoilerExam2026\\UnitTest1.cs",
+              "ToolTip": "D:\\Vania-Moneva\\SoftUni\\05. Back-End Technologies\\06. Back-End Technologies Advanced\\Exam\\Story SpoilerExam2026\\Story SpoilerExam2026\\UnitTest1.cs",
+              "RelativeToolTip": "Story SpoilerExam2026\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T07:34:08.609Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
